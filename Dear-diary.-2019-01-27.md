@@ -1,0 +1,1 @@
+Idag har jag sett till att uppfylla kriterierna för uppgiften. Jag har tyvärr ej så många sidor, men har implementerat js, mediaquaries och lite annat i sidan. 
